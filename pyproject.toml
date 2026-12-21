@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "every9d"
+version = "1.0.0"
+description = "Every9D: baseline 9D pose estimator, dataset reader and evaluation protocol"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1", "numpy", "pillow", "pyarrow", "huggingface_hub", "scipy"]
+
+[project.optional-dependencies]
+train = ["torchvision"]
+test = ["pytest"]
+
+[project.scripts]
+every9d = "every9d.__main__:main"
+
+[tool.setuptools]
+license-files = ["LICENSE", "NOTICE.md", "third_party_licenses/*.txt"]
+
+[tool.setuptools.packages.find]
+include = ["every9d*"]
