@@ -121,7 +121,8 @@
         <p>
           Annotating one object by hand takes about four minutes. We annotate only 1,000 reference objects
           that way, fewer than 0.01% of all images, and propagate their canonical frames to every other
-          object by cross-instance alignment.
+          object by cross-instance alignment. Every propagated pose is then verified by a person: 74.9% are
+          accepted, 18.1% removed for unreliable geometry, and the rest sent back for a new reference.
         </p>
       </div>
       <div class="hl__side">
@@ -162,12 +163,11 @@
     <article class="hl hl--wide hl--one">
       <div class="hl__text">
         <p class="hl__n">04</p>
-        <h3>Every viewpoint, and every pose checked</h3>
+        <h3>Near-uniform viewpoint distribution</h3>
         <p>
-          Every9D covers the whole viewing sphere, where ImageNet3D and Pascal3D+ concentrate along the
-          equator. Every propagated pose was verified by a person: 74.9% were accepted, 18.1% removed for
-          unreliable geometry, and the rest sent back for a new reference. The test split holds at most
-          five double-checked objects per category.
+          The videos circle their object, so Every9D covers the whole viewing sphere, with only a slight
+          bias toward frontal and mildly elevated views. ImageNet3D and Pascal3D+ concentrate along the
+          equator, and HANDAL covers the sphere evenly but has few categories.
         </p>
       </div>
       <a class="hl__fig hl__fig--pad" href="assets/img/viewpoint_distribution.webp">
