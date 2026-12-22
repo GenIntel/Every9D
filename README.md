@@ -108,19 +108,18 @@ every9d eval --checkpoint every9d
 every9d eval --checkpoint every9d_imagenet3d --fraction 0.1     # a tenth of the test split
 ```
 
-Results of the two checkpoints on the Every9D test split (58,382 frames of 3,651 objects in 898
-categories), computed with this code, as means over all frames:
+Results on the Every9D test split, as reported in the paper:
 
-| Checkpoint | 30° | 10° | 5° | 30° sym | 10° sym | 5° sym | 3D IoU |
-|------------|-----|-----|----|---------|---------|--------|--------|
-| `every9d` | 37.3 | 11.5 | 2.6 | 62.6 | 28.3 | 10.8 | 50.3 |
-| `every9d_imagenet3d` | 34.6 | 9.8 | 2.0 | 59.4 | 24.6 | 9.4 | 49.2 |
+| Checkpoint | 30° | 10° | 5° | Median error | 3D IoU |
+|------------|-----|-----|----|--------------|--------|
+| `every9d` | 61.4 | 28.2 | 10.7 | 18.8° | 50.6 |
+| `every9d_imagenet3d` | 57.7 | 24.5 | 9.3 | 21.5° | 48.0 |
 
-The first three columns are the share of frames with a rotation error below the threshold. The
-`sym` columns do not count a rotation that the object's symmetry leaves open, which is what the
-paper reports. The numbers differ slightly from the paper's table, which was computed with the
-research code and an earlier training run; see the paper for the comparison with other methods
-and other test sets.
+Symmetry-aware rotation accuracy at 30°, 10° and 5°, median rotation error and mean 3D IoU. A
+symmetry-aware error does not count a rotation that the object's symmetry leaves open. For the
+other test sets (ImageNet3D, HANDAL, Omni6DPose) and the comparison with other methods see the
+paper. The released checkpoints are a later training run with the same recipe, so `every9d eval`
+can differ slightly from this table.
 
 ### Symmetry
 
