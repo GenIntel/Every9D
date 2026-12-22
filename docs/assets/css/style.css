@@ -64,6 +64,8 @@ section { padding: clamp(56px, 8vw, 104px) 0 0; }
 .hero h1 .name { display: block; font-size: clamp(2.9rem, 9vw, 6rem); font-weight: 700; letter-spacing: -.04em; line-height: 1; }
 .hero h1 .sub { display: block; margin: 18px auto 0; max-width: 24em; font-size: clamp(1.2rem, 2.7vw, 1.9rem); font-weight: 600; letter-spacing: -.02em; color: var(--dim); }
 .authors { margin: 34px 0 6px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 30px; font-size: 1.16rem; font-weight: 600; }
+.authors a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--line-2); }
+.authors a:hover { color: var(--accent); border-bottom-color: var(--accent); }
 .authors sup { color: var(--accent); margin-left: 2px; }
 .affil { color: var(--faint); font-size: .95rem; margin: 0; }
 .affil .sep { display: inline-block; width: 18px; }
