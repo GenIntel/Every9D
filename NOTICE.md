@@ -22,3 +22,6 @@ Checked against the upstream repositories on 2026-12-21.
 
 The `every9d_imagenet3d` checkpoint was trained on non-commercial data and is released for
 non-commercial use (CC BY-NC 4.0); the `every9d` checkpoint is CC BY 4.0.
+
+The project page in `docs/` ships a subset of the Inter typeface (The Inter Project Authors, SIL Open Font
+License 1.1; see `docs/assets/fonts/LICENSE.txt`).

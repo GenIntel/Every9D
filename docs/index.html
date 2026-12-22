@@ -13,300 +13,224 @@
        file (4 tags below), in robots.txt and in sitemap.xml. -->
   <link rel="canonical" href="https://genintel.github.io/Every9D/">
   <meta property="og:url" content="https://genintel.github.io/Every9D/">
-  <meta property="og:image" content="https://genintel.github.io/Every9D/assets/img/every9d_teaser_poster.jpg">
-  <meta name="twitter:image" content="https://genintel.github.io/Every9D/assets/img/every9d_teaser_poster.jpg">
+  <meta property="og:image" content="https://genintel.github.io/Every9D/assets/img/every9d_video_poster.jpg">
+  <meta name="twitter:image" content="https://genintel.github.io/Every9D/assets/img/every9d_video_poster.jpg">
   <!-- end PAGE_URL -->
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Every9D">
   <meta property="og:title" content="Every9D-22M: Large-Scale Real-World 9D Canonicalization of Everyday Objects">
   <meta property="og:description" content="9D pose annotations for 22.8M real-world images from 114K object-centric videos, with a train / test split. Built on uCO3D. ICLR 2027.">
-  <meta property="og:image:width" content="1080">
+  <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="1080">
-  <meta property="og:image:alt" content="Cover frame of the Every9D teaser video">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image:alt" content="The word Every9D built from hundreds of canonicalized objects">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Every9D-22M: Large-Scale Real-World 9D Canonicalization of Everyday Objects">
   <meta name="twitter:description" content="9D pose annotations for 22.8M real-world images from 114K object-centric videos, with a train / test split. Built on uCO3D. ICLR 2027.">
-  <meta name="twitter:image:alt" content="Cover frame of the Every9D teaser video">
+  <meta name="twitter:image:alt" content="The word Every9D built from hundreds of canonicalized objects">
 
+  <link rel="preload" href="assets/fonts/inter-regular.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<header class="hero wrap">
-  <h1><span class="name">Every9D-22M</span>: Large-Scale Real-World 9D Canonicalization of Everyday Objects</h1>
-  <p class="authors">
-    <span>Leonhard Sommer<sup>1,*</sup></span>,
-    <span>Emil Akopyan<sup>1,*</sup></span>,
-    <span>Adam Kortylewski<sup>2</sup></span>
-  </p>
-  <p class="affil"><sup>1</sup>University of Freiburg &nbsp; <sup>2</sup>CISPA Helmholtz Center for Information Security</p>
-  <p class="note"><sup>*</sup>Equal contribution</p>
-  <p class="venue">ICLR 2027</p>
-
-  <nav aria-label="Project links">
-    <ul class="buttons">
-      <li><a href="https://arxiv.org/abs/2605.28270">Paper</a></li>
-      <li><a href="https://github.com/GenIntel/Every9D">Code</a></li>
-      <li><a href="https://huggingface.co/datasets/GenIntelLab/Every9D">Dataset</a></li>
-      <li><a href="https://huggingface.co/GenIntelLab/Every9D-Pose">Pose models</a></li>
-      <li><a class="secondary" href="#bibtex">BibTeX</a></li>
+<nav class="top" aria-label="Page">
+  <div class="wrap top__in">
+    <a class="brand" href="#top"><svg class="triad" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 18V4" stroke="#3e8e60"/><path d="M16 18l12 6" stroke="#d64526"/><path d="M16 18L5 25" stroke="#3b6fb6"/><circle cx="16" cy="18" r="2.2" fill="#14161a" stroke="none"/></svg><span>Every9D</span></a>
+    <ul class="top__links">
+      <li><a href="#video">Video</a></li>
+      <li><a href="#highlights">Highlights</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#cite">Cite</a></li>
     </ul>
-  </nav>
+    <a class="btn btn--solid btn--sm" href="https://arxiv.org/abs/2605.28270">Paper</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="venue">ICLR 2027</p>
+    <h1><span class="name">Every9D-22M</span><span class="sub">Large-Scale Real-World 9D Canonicalization of Everyday Objects</span></h1>
+    <p class="authors">
+      <span>Leonhard Sommer<sup>1,*</sup></span>
+      <span>Emil Akopyan<sup>1,*</sup></span>
+      <span>Adam Kortylewski<sup>2</sup></span>
+    </p>
+    <p class="affil"><sup>1</sup>University of Freiburg <span class="sep"></span> <sup>2</sup>CISPA Helmholtz Center for Information Security <span class="sep"></span> <sup>*</sup>equal contribution</p>
+    <ul class="buttons" aria-label="Project links">
+      <li><a class="btn btn--solid" href="https://arxiv.org/abs/2605.28270"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg>Paper</a></li>
+      <li><a class="btn" href="https://huggingface.co/datasets/GenIntelLab/Every9D"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>Dataset</a></li>
+      <li><a class="btn" href="https://github.com/GenIntel/Every9D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>Code</a></li>
+      <li><a class="btn" href="#video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>Video</a></li>
+      <li><a class="btn" href="#cite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17V9a3 3 0 013-3M14 17V9a3 3 0 013-3M5 12h4v5H5zM14 12h4v5h-4z"/></svg>BibTeX</a></li>
+    </ul>
+  </div>
 </header>
 
-<main class="wrap">
+<main>
 
-  <figure class="teaser">
-    <video controls muted playsinline preload="metadata" width="1080" height="1080"
-           poster="assets/img/every9d_teaser_poster.jpg"
-           aria-label="Teaser video, 45 seconds: how Every9D is annotated, how text labels per axis define orientation and symmetry, and how the dataset compares in size with earlier real-world pose datasets">
-      <source src="assets/video/every9d_teaser.mp4" type="video/mp4">
-      Your browser does not play this video. <a href="assets/video/every9d_teaser.mp4">Download the teaser (MP4, 16 MB)</a>.
-    </video>
-  </figure>
+  <section id="video" class="wrap">
+    <figure class="player">
+      <video controls playsinline preload="metadata" width="1920" height="1080"
+             poster="assets/img/every9d_video_poster.jpg"
+             aria-label="Overview video, four and a half minutes, without sound: why category-level pose is hard to annotate, how Every9D is built in five steps, the baseline model and the results">
+        <source src="assets/video/every9d_video.mp4" type="video/mp4">
+        Your browser does not play this video. <a href="assets/video/every9d_video.mp4">Download it (MP4)</a>.
+      </video>
+      <figcaption>The paper in four and a half minutes. The video has no sound; every scene is captioned.</figcaption>
+    </figure>
 
-  <ul class="stats" aria-label="Headline numbers">
-    <li><b>22.8M</b><span>real-world images with a 9D pose</span></li>
-    <li><b>114K</b><span>objects, one object-centric video each</span></li>
-    <li><b>630</b><span>categories with five test objects; 960 categories in total</span></li>
-    <li><b>1,000</b><span>objects annotated by hand; the rest propagated</span></li>
-    <li><b>199 h</b><span>of human effort: 67 h annotation, 132 h verification of every pose</span></li>
-  </ul>
+    <ul class="stats" aria-label="Headline numbers">
+      <li><b>22.8M</b><span>real-world images with a 9D pose</span></li>
+      <li><b>114K</b><span>objects, one video each</span></li>
+      <li><b>960</b><span>everyday categories</span></li>
+      <li><b>199 h</b><span>of human effort for all of it</span></li>
+    </ul>
 
-  <section id="overview" class="narrow">
-    <h2>Overview</h2>
-    <p class="lead">
-      A 9D pose is the 3D rotation, 3D translation and 3D extent of an object. Every9D-22M provides it for
-      22.8M real-world images, in one canonical frame per category, with a training and a test split.
-      The images come from the object-centric videos of
-      <a href="https://github.com/facebookresearch/uco3d">uCO3D</a> (Liu et al., CVPR 2025), which we annotate.
-    </p>
-    <p>
-      Annotating one object by hand takes about 4 minutes. We annotate 1,000 reference objects that way,
-      propagate their canonical frames to the other objects by cross-instance alignment, and verify every
-      propagated pose from three views.
+    <p class="tldr">
+      A 9D pose is the rotation, translation and size of an object. Every9D-22M provides it for every frame of
+      114K object-centric videos from <a href="https://github.com/facebookresearch/uco3d">uCO3D</a>, in one
+      canonical frame per category, with a training and a test split.
     </p>
   </section>
 
-  <section id="abstract" class="narrow">
-    <h2>Abstract</h2>
-    <p>
-      Estimating the 9D pose of everyday objects from a single real-world image remains challenging. This is
-      largely due to the lack of large-scale supervision. Most existing datasets either rely heavily on
-      synthetic renderings or provide limited coverage of real-world objects. We address this gap with
-      Every9D-22M, a dataset of 9D pose annotations for 22.8M real-world images from 114K object-centric
-      videos spanning 630 everyday object categories, making it nearly two orders of magnitude larger than
-      any prior real-world 9D pose dataset in at least one of category, object, or image count. The 9D poses
-      are non-metric: they are defined up to one global scale per sequence and aligned with the depth
-      estimates.
-    </p>
-    <p>
-      To achieve this scale, we leverage object-centric videos by reconstructing object-level point clouds
-      via multi-view geometry and aligning similar instances into a shared canonical coordinate frame.
-      Canonical poses are manually annotated for only a small set of reference objects (fewer than 0.01% of
-      all images) and propagated to the remaining instances via cross-instance alignment. All propagated
-      canonical poses are then verified from multiple viewpoints.
-    </p>
-    <p>
-      We further introduce cross-category orientation rules that induce category-level symmetries, enabling
-      symmetry-aware evaluation. Beyond establishing dedicated training and evaluation splits as a benchmark
-      for 9D pose foundation models, we show that training on Every9D-22M generalizes better to other
-      datasets than training on existing datasets, and outperforms prior foundation models in coarse
-      rotation accuracy on all benchmarks except the viewpoint-biased ImageNet3D, where joint training with
-      ImageNet3D surpasses them as well.
-    </p>
-  </section>
+  <section id="highlights" class="wrap">
+    <p class="eyebrow">Highlights</p>
+    <h2>What is new</h2>
 
-  <section id="examples">
-    <figure>
-      <a class="fig flush" href="assets/img/teaser.webp">
+    <article class="hl">
+      <div class="hl__text">
+        <p class="hl__n">01</p>
+        <h3>The largest real-world 9D pose dataset</h3>
+        <p>
+          Nearly two orders of magnitude larger than any earlier real-world 9D pose dataset in at least one
+          of category, object or image count. Objects of one category share one canonical frame, so a
+          wine glass, a fork or a scooter always has its top, back and right in the same place.
+        </p>
+      </div>
+      <a class="hl__fig" href="assets/img/teaser.webp">
         <img src="assets/img/teaser.webp" width="2000" height="1003" loading="lazy"
              alt="Grid of canonicalized objects, three instances per category shown in the same orientation: wine glasses, sunglasses, forks, fire hydrants, watches, motorcycles, teddy bears, scissors, calculators, bottles, phones, headphones, scooters, stools, wallets, benches, guitars, toy cars and paint brushes.">
       </a>
-      <figcaption>
-        Example canonicalized objects. Each object is reconstructed as a 3D Gaussian Splat from an
-        object-centric video in uCO3D. Cross-instance alignment establishes shared canonical coordinate
-        frames, which are then propagated to all video frames.
-      </figcaption>
-    </figure>
-  </section>
+    </article>
 
-  <section id="method">
-    <h2>How it is built</h2>
-    <p class="narrow">
-      A small set of manually annotated reference objects defines the canonical frames. They are propagated
-      automatically to the other objects and to all their video frames. Manual work is needed only for
-      stage 3 and stage 5.
-    </p>
-    <figure>
-      <a class="fig scroll" style="--h:240px" href="assets/img/method_overview.webp">
+    <article class="hl hl--wide">
+      <div class="hl__text">
+        <p class="hl__n">02</p>
+        <h3>199 hours of human effort, not years</h3>
+        <p>
+          Annotating one object by hand takes about four minutes. We annotate only 1,000 reference objects
+          that way, fewer than 0.01% of all images, and propagate their canonical frames to every other
+          object by cross-instance alignment.
+        </p>
+      </div>
+      <div class="hl__side">
+        <ol class="steps">
+          <li><b>Cluster</b> the videos by their DINOv3 embedding</li>
+          <li><b>Select</b> the medoid of each cluster as its reference</li>
+          <li><b>Annotate</b> the reference: axes and an oriented 3D box</li>
+          <li><b>Align</b> every other object to it, by geometry and appearance</li>
+          <li><b>Verify</b> every pose by eye from three views</li>
+        </ol>
+      </div>
+      <a class="hl__fig hl__fig--pad" href="assets/img/method_overview.webp">
         <img src="assets/img/method_overview.webp" width="2400" height="727" loading="lazy"
              alt="Overview of the canonicalization framework in five steps: 1 cluster the videos, 2 select a reference per cluster, 3 annotate the 9D pose of the reference as an oriented 3D box, 4 align each other object to the reference, 5 verify, marking objects to skip or remove. An arrow leads back from verification to clustering: iterate over skipped videos.">
       </a>
-      <figcaption>The canonicalization framework.<span class="fig-hint"> Scroll the figure sideways, or tap it to open it at full size.</span></figcaption>
-    </figure>
-    <ol class="stages">
-      <li><b>Cluster the videos.</b>
-        One embedding per video: DINOv3 features of 32 uniformly sampled frames, normalized and averaged.
-        Cosine k-means with k = 500, independent of the category labels.</li>
-      <li><b>Select a reference per cluster.</b>
-        The cluster medoid, i.e. the video whose embedding has the smallest average distance to all others
-        in its cluster.</li>
-      <li><b>Annotate the 9D pose of the reference.</b>
-        Camera poses and a sparse point cloud come from VGGSfM; the object is cut out by multi-view masking
-        (LangSAM masks, stabilized by XMem). An annotator sets the axes in an interactive tool in 1°
-        steps, and an oriented 3D box is fitted to the masked point cloud. All labels were cross-verified
-        by a second annotator.</li>
-      <li><b>Align every object to its reference.</b>
-        A transformation of rotation, translation and scale, estimated by RANSAC and gradient-based
-        refinement on a weighted sum of a geometric distance (Chamfer) and an appearance distance
-        (multi-view DINO features on an alpha-shape surface). The resulting pose is propagated to all
-        frames of the video.</li>
-      <li><b>Verify every pose.</b>
-        Each canonicalized reconstruction is shown from the front, top and right, about 2 seconds per
-        object. Objects with unreliable geometry are removed; objects that are fine but misaligned are
-        skipped and processed again with new references.</li>
-    </ol>
-    <p style="margin-top:16px">
-      We run two iterations. Across both, 74.9% of the sequences are accepted, 18.1% are removed and 7.0%
-      remain skipped.
-    </p>
-    <figure>
-      <div class="fig-pair">
-        <a class="fig" href="assets/img/annotation_tool.webp">
-          <img src="assets/img/annotation_tool.webp" width="1600" height="1004" loading="lazy"
-               alt="Screenshot of the annotation tool: a reconstructed object with its oriented bounding box and canonical axes, next to controls to adjust the axes.">
-        </a>
-        <a class="fig" href="assets/img/verification_tool.webp">
-          <img src="assets/img/verification_tool.webp" width="1600" height="1008" loading="lazy"
-               alt="Screenshot of the verification tool: a page of shoes rendered from the front, top and right with their axes; the reference is framed in yellow, one shoe is marked to skip in red and three are crossed out for removal.">
-        </a>
+    </article>
+
+    <article class="hl">
+      <div class="hl__text">
+        <p class="hl__n">03</p>
+        <h3>Orientation by text label, symmetry for free</h3>
+        <p>
+          Which way is the top of a racket? Annotators do not agree by default. We define each axis by a
+          short text rule that holds across categories: 46 directions cover all categories, and
+          categories that share rules share a frame. Symmetries are not annotated. They follow from what
+          the rules leave open.
+        </p>
       </div>
-      <figcaption>
-        Left: the annotation tool for reference objects (stage 3). Right: the verification tool (stage 5),
-        which renders each object from the front, top and right.
-      </figcaption>
-    </figure>
-  </section>
+      <div class="hl__fig hl__fig--rules">
+        <dl class="rules">
+          <div><dt>Chair</dt><dd><q>stand upward</q> <i>+</i> <q>user backward</q></dd><dd class="out">two directions: no symmetry</dd></div>
+          <div><dt>Tennis racket</dt><dd><q>along grab one hand toward function</q> <i>+</i> <q>toward and away from object</q></dd><dd class="out">a direction and an axis: a half turn is a symmetry</dd></div>
+          <div><dt>Baseball bat</dt><dd><q>along grab one hand toward function</q></dd><dd class="out">one direction: free to rotate about it</dd></div>
+        </dl>
+      </div>
+    </article>
 
-  <section id="orientation">
-    <h2>Orientation by text label, symmetry for free</h2>
-    <div class="narrow">
-      <p>
-        Category-level pose needs a rule for which way is top and which way is back, and annotators do
-        not agree on one by default. We define the axes with short text rules that hold across categories.
-        They follow three principles: the object's intrinsic orientation (how it stands, moves or is
-        mounted), its interaction with the user (how it is grasped, whether it faces the user), and its
-        interaction with other objects (for example the direction in which a tool acts).
-      </p>
-      <p>
-        There are 24 intrinsic directions, 17 object-user directions and 5 object-user-object directions.
-        Each category is assigned one rule per axis, or none. This maps the 1,076 LVIS categories that
-        appear in uCO3D to 101 orientation categories, so categories that share rules, such as a tennis
-        racket, a spatula and a bottle opener, also share a frame.
-      </p>
-      <p>
-        Symmetries are not annotated. They follow from what the rules leave open: a rule that names an
-        axis rather than a direction gives a discrete symmetry, and an axis without a rule gives a
-        continuous one. All rotation metrics in the paper are symmetry-aware.
-      </p>
-    </div>
-    <div class="table-scroll">
-      <table class="wrap-text">
-        <thead>
-          <tr><th>Category</th><th>Top</th><th>Back</th><th>What stays open</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Chair</td><td><q>stand upward</q></td><td><q>user backward</q></td><td>Nothing: two directions fix the frame.</td></tr>
-          <tr><td>Tennis racket</td><td><q>along grab one hand toward function</q></td><td><q>toward and away from object</q>, an axis</td><td>The direction of the back axis: a discrete symmetry.</td></tr>
-          <tr><td>Baseball bat</td><td><q>along grab one hand toward function</q></td><td>no rule</td><td>Any rotation about the top axis: a continuous symmetry.</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="table-note">Rules quoted from the category mapping in the paper's supplementary material, which lists all categories.</p>
-  </section>
-
-  <section id="dataset">
-    <h2>Dataset</h2>
-    <div class="narrow">
-      <p>
-        The 22.8M images are 200 sampled frames per video. Each category contributes at most five objects
-        to the test set, chosen among the highest-quality annotations and double-checked by human
-        annotators. All remaining videos form the training set. No object is in both.
-      </p>
-    </div>
-    <div class="table-scroll narrow">
-      <table>
-        <thead>
-          <tr><th></th><th>Train</th><th>Test</th><th>Train + test</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>Objects (videos)</td><td>110,882</td><td>3,651</td><td>114,533</td></tr>
-          <tr><td>Categories</td><td>895</td><td>898</td><td>960</td></tr>
-          <tr><td>Categories with at least 5 objects</td><td>639</td><td>630</td><td>721</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="table-note narrow">
-      Evaluation uses all 898 test categories. 65 of them have no object in the training set.
-    </p>
-
-    <h3>Categories</h3>
-    <figure>
-      <a class="fig scroll" style="--h:380px" href="assets/img/category_distribution.webp">
-        <img src="assets/img/category_distribution.webp" width="2400" height="1013" loading="lazy"
-             alt="Two bar charts of the share of objects per super-category, for the initial dataset (uCO3D) and the canonicalized dataset (Every9D), over about 50 super-categories from dishware and serving pieces, fruit, and vegetables and legumes down to plants. The two distributions are similar.">
-      </a>
-      <figcaption>
-        Share of objects per super-category before (top) and after (bottom) canonicalization. Filtering
-        keeps the broad distribution. The main changes are animals, where moving subjects break the
-        assumption of one consistent frame, and meals, which often contain several small objects. <span class="fig-hint">Scroll the figure sideways, or tap it to open it at full size.</span>
-      </figcaption>
-    </figure>
-
-    <h3>Viewpoints</h3>
-    <figure>
-      <a class="fig scroll" style="--h:200px" href="assets/img/viewpoint_distribution.webp">
+    <article class="hl hl--wide hl--one">
+      <div class="hl__text">
+        <p class="hl__n">04</p>
+        <h3>Every viewpoint, and every pose checked</h3>
+        <p>
+          Every9D covers the whole viewing sphere, where ImageNet3D and Pascal3D+ concentrate along the
+          equator. Every propagated pose was verified by a person: 74.9% were accepted, 18.1% removed for
+          unreliable geometry, and the rest sent back for a new reference. The test split holds at most
+          five double-checked objects per category.
+        </p>
+      </div>
+      <a class="hl__fig hl__fig--pad" href="assets/img/viewpoint_distribution.webp">
         <img src="assets/img/viewpoint_distribution.webp" width="2400" height="447" loading="lazy"
              alt="Four Mollweide maps of camera directions in the canonical object frame. HANDAL: even coverage. ImageNet3D and Pascal3D+: concentrated along the equator and at the front, with empty regions. Every9D: the whole sphere is covered, somewhat denser at the front and slightly above the horizon.">
       </a>
-      <figcaption>
-        Camera directions in the canonical object frame (Mollweide projection). ImageNet3D and Pascal3D+
-        concentrate along the equator. HANDAL covers the hemisphere evenly but has few categories.
-        Every9D covers the viewing sphere broadly, with a slight bias toward frontal and mildly elevated
-        views. <span class="fig-hint">Scroll the figure sideways, or tap it to open it at full size.</span>
-      </figcaption>
-    </figure>
-
-    <h3>Label quality and limits</h3>
-    <div class="narrow">
-      <p>
-        On 125 uniformly sampled training objects, compared with independent annotations by two people,
-        92.8% of the generated labels are within 30° and 85.6% within 15° (symmetry-aware). Against manual
-        oriented 3D boxes for 125 training objects, the generated boxes reach a mean 3D IoU of 74.9.
-      </p>
-      <p>
-        The poses are not metric. Depth comes from monocular DepthAnythingV2 estimates aligned to the
-        structure-from-motion reconstruction, so translation and extent are consistent within a video but
-        share its arbitrary scale. Each video is assumed to show one static object.
-      </p>
-    </div>
+    </article>
   </section>
 
-  <section id="results">
-    <h2>Results</h2>
-    <div class="narrow">
-      <p>
-        As a baseline we train a simple RGB-D pose regressor: each pixel is lifted to 3D with its depth and
-        carries its DINOv2 patch feature, a LitePT point backbone encodes the cloud, and a two-layer MLP
-        predicts translation, size and a 6D rotation. The model has 37M parameters, 15M of them trainable,
-        and runs at 36 FPS (batch size 1, one L40S GPU). The table compares it with prior pose foundation
-        models on four real-world benchmarks.
+  <section id="results" class="band">
+    <div class="wrap">
+      <p class="eyebrow">Results</p>
+      <h2>A simple model trained on Every9D beats pose foundation models</h2>
+      <p class="lead">
+        Our baseline is a small RGB-D pose regressor: DINOv2 features on depth points, a point transformer
+        and an MLP, at 36 frames per second. Trained on Every9D alone, it is ahead of OrientAnything,
+        WildDet3D and SAM3D on three of four real-world benchmarks.
       </p>
-    </div>
-    <p class="scroll-hint">Scroll the table sideways to see all benchmarks.</p>
-    <div class="table-scroll wide" tabindex="0" role="region" aria-label="Comparison with foundation models">
+      <ul class="deltas" aria-label="Lead over the best foundation model, rotation accuracy at 30 degrees">
+        <li><b>+14.0</b><span>Every9D-test</span></li>
+        <li><b>+21.0</b><span>HANDAL</span></li>
+        <li><b>+18.8</b><span>Omni6DPose-ROPE</span></li>
+        <li class="alt"><b>+2.7</b><span>ImageNet3D, with joint training</span></li>
+      </ul>
+      <p class="deltas-note">
+        Points of symmetry-aware rotation accuracy at 30° over the best foundation model. On ImageNet3D,
+        whose viewpoints concentrate along the equator, the model trained on Every9D alone is behind;
+        trained jointly with ImageNet3D it leads there too.
+      </p>
+
+      <figure class="qual">
+        <a href="assets/img/results.webp">
+          <img src="assets/img/results.webp" width="2000" height="937" loading="lazy"
+               alt="Twelve test images, each shown three times with a 3D box and axes: ground truth, our prediction and OrientAnythingV2's. Objects include a metal cylinder, a bolt, a baseball bat, a glove, a scooter, a container, a helmet, an elephant figurine, a cucumber and a pan. Our boxes and axes mostly match the ground truth; OrientAnythingV2's axes are often rotated.">
+        </a>
+        <figcaption>
+          Every9D test split: ground truth, our prediction and OrientAnythingV2, which predicts no box and is
+          drawn with the ground-truth one.
+        </figcaption>
+      </figure>
+
+      <div class="pair">
+        <div>
+          <h3>Better training data</h3>
+          <p>
+            Trained on one dataset at a time, the model trained on Every9D has the highest accuracy at 30°
+            on every benchmark other than its own: +13.9 points on ImageNet3D, +3.3 on HANDAL and +29.0 on
+            Omni6DPose-ROPE over the next-best out-of-distribution training set.
+          </p>
+        </div>
+        <div>
+          <h3>Consistent axes</h3>
+          <p>
+            Foundation models often flip their axes. One axis convention per orientation category explains
+            53.4% of the best foundation model's correct-up-to-relabelling frames on Every9D-test, against
+            70.2% for ours.
+          </p>
+        </div>
+      </div>
+
+      <details class="more">
+        <summary>Full comparison with foundation models</summary>
+        <div class="table-scroll wide" tabindex="0" role="region" aria-label="Comparison with foundation models">
       <table class="results">
         <thead>
           <tr>
@@ -340,130 +264,30 @@
       <sup>‡</sup>OrientAnythingV2 is also trained on ImageNet3D. Accuracy at 30° is the primary metric,
       as category-level orientation is often not defined more finely.
     </p>
-
-    <div class="narrow">
-      <h3>What the table shows</h3>
-      <ul>
-        <li>
-          On Every9D-test, HANDAL and Omni6DPose-ROPE, the model trained on Every9D alone is ahead of
-          every foundation model at 30°, by 14.0, 21.0 and 18.8 points over the best of them, and also at
-          10° and 5°. Its median error is about half that of the best foundation model (18.8° vs 37.8°,
-          50.9° vs 98.8°, 26.0° vs 52.5°).
-        </li>
-        <li>
-          On ImageNet3D it is not. Trained on Every9D alone, our model reaches 39.2 at 30°, behind
-          OrientAnythingV2 (62.7), SAM3D (55.0) and OrientAnythingV1 (48.4), and it is behind all four
-          foundation models at 10° and 5°. ImageNet3D's viewpoints concentrate along the equator (see the
-          viewpoint figure above), and models trained on broader viewpoint coverage do worse there.
-        </li>
-        <li>
-          Trained jointly on ImageNet3D and Every9D (half of each batch from each), the model is ahead of
-          all foundation models on ImageNet3D at every threshold, by 2.7 points over OrientAnythingV2 at
-          30°. It gives up 2.7 to 6.6 points at 30° on the other three benchmarks compared with training
-          on Every9D alone, and at 10° and 5° SAM3D is slightly ahead of it there.
-        </li>
-        <li>
-          SAM3D has the highest 3D IoU on HANDAL (29.3 vs 26.9) and is the only foundation model that is
-          competitive at 10° and 5°. Its median error stays above 53° on those three benchmarks, and it
-          runs at 0.15 FPS.
-        </li>
-        <li>
-          The lower accuracy of the foundation models is not a fixed difference in convention. Among frames
-          that are correct up to one of the 24 axis relabellings, a single relabelling per orientation
-          category explains 53.4% for the best foundation model (SAM3D) on Every9D-test, against 70.2% for
-          our model; a fixed convention would give 100%.
-        </li>
-      </ul>
-
-      <h3>Every9D as training data</h3>
-      <p>
-        Training the same model on one dataset at a time, the one trained on Every9D has the highest
-        accuracy at 30° and the lowest median error on every benchmark other than its own, among the
-        training sets that are out-of-distribution for that benchmark: +13.9 points on ImageNet3D and
-        +3.3 on HANDAL over the next best (the synthetic Omni6DPose-SOPE), and +29.0 on Omni6DPose-ROPE
-        over the next best (ImageNet3D). At 10° and 5°, synthetic training sets are ahead in two cases:
-        Omni6DPose-SOPE on HANDAL, and the OrientAnythingV2 renders at 5° on ImageNet3D.
-      </p>
-      <p>
-        65 of the 898 test categories have no object in the training set. On these, training on Every9D
-        gives 49.2 at 30°, against 41.9 for Omni6DPose-SOPE, 25.6 for ImageNet3D and 15.7 for HANDAL.
-      </p>
-    </div>
-
-    <figure>
-      <a class="fig flush scroll" style="--h:380px" href="assets/img/results.webp">
-        <img src="assets/img/results.webp" width="2000" height="937" loading="lazy"
-             alt="Twelve test images, each shown three times with a 3D box and axes: ground truth, our prediction and OrientAnythingV2's. Objects include a metal cylinder, a bolt, a baseball bat, a glove, a scooter, a container, a helmet, an elephant figurine, a cucumber and a pan. Our boxes and axes mostly match the ground truth; OrientAnythingV2's axes are often rotated.">
-      </a>
-      <figcaption>
-        Qualitative results on the Every9D test split. OrientAnythingV2 does not predict 3D boxes, so its
-        rotation is drawn with the ground-truth box. Predicted axes are color-coded as red (left), green
-        (back) and blue (top). <span class="fig-hint">Scroll the figure sideways, or tap it to open it at full size.</span>
-      </figcaption>
-    </figure>
-  </section>
-
-  <section id="use">
-    <h2>Use it</h2>
-    <div class="narrow">
-      <p>
-        The dataset is on the Hugging Face Hub as
-        <a href="https://huggingface.co/datasets/GenIntelLab/Every9D"><code>GenIntelLab/Every9D</code></a>,
-        under CC BY 4.0. There are two ways to use it.
-      </p>
-    </div>
-    <div class="options wide">
-      <div>
-        <h3>A. Ready-to-train crops</h3>
-        <p>
-          The <code>frames</code> config holds RGB-D crops at 256 × 256 with masks, intrinsics, pose, size
-          and symmetry code, up to 16 frames per sequence (about 270 GB). No uCO3D download is needed.
+        <p class="table-note">
+          Symmetry-aware rotation accuracy at 30°, 10° and 5° (higher is better), median rotation error in
+          degrees (Med., lower is better) and mean 3D IoU of the oriented boxes (higher is better). Best in
+          <b>bold</b>, second best <u>underlined</u>. A dash marks rotation-only models.
+          <sup>‡</sup>OrientAnythingV2 is also trained on ImageNet3D.
         </p>
-      </div>
-      <div>
-        <h3>B. A pose for every frame of a uCO3D video</h3>
-        <p>
-          The <code>tforms</code> config holds one rigid transform per sequence, plus size and symmetry
-          (about 20 MB). Combined with the cameras in uCO3D's <code>metadata.sqlite</code>, it gives the
-          pose of every frame.
-        </p>
-      </div>
-    </div>
-    <div class="codeblock wide">
-      <button class="copy" type="button" data-target="code-load">Copy</button>
-<pre><code id="code-load">from datasets import load_dataset
-
-# A: RGB-D crops. Stream them; the full train split is about 260 GB.
-frames = load_dataset("GenIntelLab/Every9D", "frames", split="test", streaming=True)
-row = next(iter(frames))    # tensors are stored compressed, see decode() on the dataset card
-
-# B: one transform per uCO3D sequence.
-tforms = load_dataset("GenIntelLab/Every9D", "tforms", split="test")
-t = tforms[0]               # sequence_name, world_tform4x4_obj, obj_size3d, obj_syms, ...</code></pre>
-    </div>
-    <div class="narrow">
-      <p>
-        The <a href="https://huggingface.co/datasets/GenIntelLab/Every9D">dataset card</a> has the
-        <code>decode</code> function, all fields, and the steps from uCO3D's camera to the Every9D pose.
-        Conventions: the camera is OpenGL (+X right, +Y up, −Z forward); the object frame is X = right,
-        Y = top, Z = back of the category's canonical orientation; translations, depth and sizes are in
-        the units of each sequence's reconstruction, not metres.
-      </p>
-      <p>
-        The code of the baseline model is at
-        <a href="https://github.com/GenIntel/Every9D">github.com/GenIntel/Every9D</a>. Checkpoints trained
-        on Every9D and on Every9D + ImageNet3D are at
-        <a href="https://huggingface.co/GenIntelLab/Every9D-Pose">GenIntelLab/Every9D-Pose</a>; the second
-        one is for non-commercial use, as ImageNet3D is.
-      </p>
+      </details>
     </div>
   </section>
 
-  <section id="bibtex" class="narrow">
+  <section id="get" class="wrap">
+    <p class="eyebrow">Links</p>
+    <h2>Get Every9D</h2>
+    <ul class="cards">
+      <li><a href="https://arxiv.org/abs/2605.28270"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg><b>Paper</b><span>arXiv 2605.28270, with the supplementary material and all category rules</span></a></li>
+      <li><a href="https://huggingface.co/datasets/GenIntelLab/Every9D"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg><b>Dataset</b><span>Poses for every uCO3D video and ready-to-train crops, on Hugging Face, CC BY 4.0</span></a></li>
+      <li><a href="https://github.com/GenIntel/Every9D"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg><b>Code</b><span>The baseline model, the dataset reader, evaluation and training</span></a></li>
+    </ul>
+  </section>
+
+  <section id="cite" class="wrap narrow">
+    <p class="eyebrow">Citation</p>
     <h2>BibTeX</h2>
-    <p>
-      If you use Every9D, please cite it together with uCO3D, which provides the videos, depth and cameras.
-    </p>
+    <p>If you use Every9D, please cite it together with uCO3D, which provides the videos, depth and cameras.</p>
     <div class="codeblock">
       <button class="copy" type="button" data-target="code-bib">Copy</button>
 <pre><code id="code-bib">@misc{sommer2026every9d,
@@ -488,8 +312,16 @@ t = tforms[0]               # sequence_name, world_tform4x4_obj, obj_size3d, obj
     </div>
   </section>
 
-  <section id="acknowledgments" class="narrow">
-    <h2>Acknowledgments</h2>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="logos">
+      <img src="assets/img/logo_freiburg.png" width="721" height="80" loading="lazy" alt="University of Freiburg" style="--h:26px">
+      <img src="assets/img/logo_cispa.png" width="656" height="160" loading="lazy" alt="CISPA Helmholtz Center for Information Security" style="--h:46px">
+      <img src="assets/img/logo_bawue.png" width="600" height="118" loading="lazy" alt="State of Baden-Württemberg" style="--h:40px">
+      <img src="assets/img/logo_eu.png" width="600" height="122" loading="lazy" alt="Co-funded by the European Union" style="--h:40px">
+    </div>
     <p class="ack">
       Every9D is built entirely on <a href="https://github.com/facebookresearch/uco3d">uCO3D</a>
       (Liu et al., CVPR 2025), which we use under its CC BY 4.0 license.
@@ -503,17 +335,11 @@ t = tforms[0]               # sequence_name, world_tform4x4_obj, obj_size3d, obj
       and GCS, funded by the European Commission, the Federal Ministry of Research, Technology and Space
       (BMFTR), and North Rhine-Westphalia's Ministry of Culture and Science.
     </p>
-    <div class="logos">
-      <img src="assets/img/logo_bawue.png" width="600" height="118" loading="lazy" alt="Logo of the state of Baden-Württemberg">
-      <img src="assets/img/logo_eu.png" width="600" height="122" loading="lazy" alt="Co-funded by the European Union">
-    </div>
-  </section>
-
-</main>
-
-<footer class="wrap">
-  © 2026 Leonhard Sommer, Emil Akopyan, Adam Kortylewski. Dataset annotations released under
-  <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+    <p class="copy-line">
+      © 2026 Leonhard Sommer, Emil Akopyan, Adam Kortylewski. Dataset annotations released under
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+    </p>
+  </div>
 </footer>
 
 <script src="assets/js/main.js" defer></script>

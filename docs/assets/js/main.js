@@ -21,3 +21,12 @@ document.querySelectorAll("button.copy").forEach(function (btn) {
     }
   });
 });
+
+// Hairline under the navigation bar once the page has scrolled.
+(function () {
+  var nav = document.querySelector(".top");
+  if (!nav) return;
+  var set = function () { nav.classList.toggle("is-stuck", window.scrollY > 8); };
+  set();
+  window.addEventListener("scroll", set, { passive: true });
+})();
