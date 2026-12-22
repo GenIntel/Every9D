@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://genintel.github.io/Every9D/sitemap.xml

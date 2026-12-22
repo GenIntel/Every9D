@@ -1,6 +1,6 @@
 # Every9D-22M: Large-Scale Real-World 9D Canonicalization of Everyday Objects
 
-[Paper](https://arxiv.org/abs/2605.28270) · [Project page](https://genintel.github.io/_Every9D/) · [Dataset](https://huggingface.co/datasets/GenIntelLab/Every9D) · [Checkpoints](https://huggingface.co/GenIntelLab/Every9D-Pose)
+[Paper](https://arxiv.org/abs/2605.28270) · [Project page](https://genintel.github.io/Every9D/) · [Dataset](https://huggingface.co/datasets/GenIntelLab/Every9D) · [Checkpoints](https://huggingface.co/GenIntelLab/Every9D-Pose)
 
 Leonhard Sommer\*, Emil Akopyan\*, Adam Kortylewski (\* equal contribution). ICLR 2027.
 
